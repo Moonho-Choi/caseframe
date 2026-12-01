@@ -1,7 +1,7 @@
 {
- "version": "2026.12.01.2",
- "file": "DMW-update-2026.12.01.2.dmwup",
- "notes": "새 메뉴 '자료실': 타블렛·휴대폰으로 동영상을 찍거나 녹음 파일을 올려 환자별로 보관하고, 동영상 두 개를 나란히 놓고 느리게 볼 수 있습니다. 저장 장소는 환경설정에서 외장 하드 등으로 바꿀 수 있습니다. 환경설정의 '상세설정'에서 위쪽 메뉴의 순서·숨기기와 표시·그래프의 색을 바꿀 수 있습니다.",
+ "version": "2026.12.01.3",
+ "file": "DMW-update-2026.12.01.3.dmwup",
+ "notes": "자료실: 녹음을 올리면 그 PC 안에서 받아쓰고 요약해 주는 기능을 넣었습니다(요약 복사 단추 포함). 받아쓰기 프로그램을 따로 깐 PC에서만 나오며, 아직 시험 중이라 다른 병원 화면에는 보이지 않습니다.",
  "built": "2026-12-01",
- "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.01.2/DMW-setup.zip"
+ "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.01.3/DMW-setup.zip"
 }
