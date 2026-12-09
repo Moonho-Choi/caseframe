@@ -1,7 +1,7 @@
 {
- "version": "2026.12.09.2",
- "file": "DMW-update-2026.12.09.2.dmwup",
- "notes": "오늘·상담·차트 목록에서 신환 이름 앞에 분홍 점이 나옵니다.",
+ "version": "2026.12.09.3",
+ "file": "DMW-update-2026.12.09.3.dmwup",
+ "notes": "작은 회색 글자를 조금 진하게 해 잘 보이게 했습니다. 차트 기록의 [편집]과 [지우기]를 잘못 누르지 않게 사이를 벌렸습니다.",
  "built": "2026-12-09",
- "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.09.2/DMW-setup.zip"
+ "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.09.3/DMW-setup.zip"
 }
