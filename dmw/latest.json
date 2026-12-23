@@ -1,7 +1,7 @@
 {
- "version": "2026.12.09.4",
- "file": "DMW-update-2026.12.09.4.dmwup",
- "notes": "휴대폰에서 차트의 사진·녹음 불러오기 단추를 맨 위로, 저장 단추를 화면 아래에 크게",
- "built": "2026-12-09",
- "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.09.4/DMW-setup.zip"
+ "version": "2026.12.23.1",
+ "file": "DMW-update-2026.12.23.1.dmwup",
+ "notes": "환자 찾기가 새로 생겼습니다(치료 종류·청구 항목·이름으로). 위쪽 메뉴의 '상담'이 '환자'로, '일지'가 '노트'로 바뀌고 차트는 환자 화면에서 엽니다. 환자 화면에 진료 기록과 덴트웹 사진 크게 보기가 생겼습니다. 노트는 비공개·공개 두 권으로 나뉘고 하루에 여러 장을 쓸 수 있습니다. 통계 > 경영에 연도별 비교가 생겼고, 지난 달도 전달·작년 같은 달과 날짜별로 견줍니다.",
+ "built": "2026-12-23",
+ "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.23.1/DMW-setup.zip"
 }
