@@ -1,7 +1,7 @@
 {
- "version": "2026.12.23.1",
- "file": "DMW-update-2026.12.23.1.dmwup",
- "notes": "환자 찾기가 새로 생겼습니다(치료 종류·청구 항목·이름으로). 위쪽 메뉴의 '상담'이 '환자'로, '일지'가 '노트'로 바뀌고 차트는 환자 화면에서 엽니다. 환자 화면에 진료 기록과 덴트웹 사진 크게 보기가 생겼습니다. 노트는 비공개·공개 두 권으로 나뉘고 하루에 여러 장을 쓸 수 있습니다. 통계 > 경영에 연도별 비교가 생겼고, 지난 달도 전달·작년 같은 달과 날짜별로 견줍니다.",
+ "version": "2026.12.23.2",
+ "file": "DMW-update-2026.12.23.2.dmwup",
+ "notes": "다른 병원에 설치하기 전 검수에서 고친 것입니다. 메모에 이모지가 있는 환자의 화면이 안 열릴 수 있던 것, 통계표를 받기 전의 보험 화면과 연도별 비교, 설치 직후 첫 화면이 안 뜰 수 있던 것을 고쳤고, 점검 화면에 찾기·진료 기록 줄을 더했습니다.",
  "built": "2026-12-23",
- "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.23.1/DMW-setup.zip"
+ "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.23.2/DMW-setup.zip"
 }
