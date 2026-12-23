@@ -1,7 +1,7 @@
 {
- "version": "2026.12.23.2",
- "file": "DMW-update-2026.12.23.2.dmwup",
- "notes": "다른 병원에 설치하기 전 검수에서 고친 것입니다. 메모에 이모지가 있는 환자의 화면이 안 열릴 수 있던 것, 통계표를 받기 전의 보험 화면과 연도별 비교, 설치 직후 첫 화면이 안 뜰 수 있던 것을 고쳤고, 점검 화면에 찾기·진료 기록 줄을 더했습니다.",
+ "version": "2026.12.23.3",
+ "file": "DMW-update-2026.12.23.3.dmwup",
+ "notes": "개발하는 병원에서만 쓰는 기능을 더한 판입니다. 다른 병원의 화면과 숫자는 달라지지 않습니다.",
  "built": "2026-12-23",
- "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.23.2/DMW-setup.zip"
+ "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.23.3/DMW-setup.zip"
 }
