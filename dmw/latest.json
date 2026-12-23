@@ -1,7 +1,7 @@
 {
- "version": "2026.12.23.4",
- "file": "DMW-update-2026.12.23.4.dmwup",
- "notes": "직원 탭에 추가 수당과 근태 기록(이 병원에서만 켜지는 기능이라 다른 병원에는 달라지는 것이 없습니다)",
+ "version": "2026.12.23.5",
+ "file": "DMW-update-2026.12.23.5.dmwup",
+ "notes": "직원 탭에 전체 근태 달력(이 병원에서만 켜지는 기능이라 다른 병원에는 달라지는 것이 없습니다)",
  "built": "2026-12-23",
- "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.23.4/DMW-setup.zip"
+ "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.23.5/DMW-setup.zip"
 }
