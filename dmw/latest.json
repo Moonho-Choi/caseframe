@@ -1,7 +1,7 @@
 {
- "version": "2026.12.23.5",
- "file": "DMW-update-2026.12.23.5.dmwup",
- "notes": "직원 탭에 전체 근태 달력(이 병원에서만 켜지는 기능이라 다른 병원에는 달라지는 것이 없습니다)",
+ "version": "2026.12.23.6",
+ "file": "DMW-update-2026.12.23.6.dmwup",
+ "notes": "직원 탭에서 근태를 달력의 날짜를 눌러 바로 넣기(이 병원에서만 켜지는 기능이라 다른 병원에는 달라지는 것이 없습니다)",
  "built": "2026-12-23",
- "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.23.5/DMW-setup.zip"
+ "install": "https://github.com/Moonho-Choi/caseframe/releases/download/dmw-2026.12.23.6/DMW-setup.zip"
 }
